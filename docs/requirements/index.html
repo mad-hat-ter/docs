@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-requirements" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Требования к ПО | Документация проекта</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://mad-hat-ter.github.io/docs/docs/requirements"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Требования к ПО | Документация проекта"><meta data-rh="true" name="description" content="Функциональные требования (FR)"><meta data-rh="true" property="og:description" content="Функциональные требования (FR)"><link data-rh="true" rel="canonical" href="https://mad-hat-ter.github.io/docs/docs/requirements"><link data-rh="true" rel="alternate" href="https://mad-hat-ter.github.io/docs/docs/requirements" hreflang="en"><link data-rh="true" rel="alternate" href="https://mad-hat-ter.github.io/docs/docs/requirements" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Требования к ПО","item":"https://mad-hat-ter.github.io/docs/docs/requirements"}]}</script><link rel="alternate" type="application/rss+xml" href="/docs/blog/rss.xml" title="Документация проекта RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/docs/blog/atom.xml" title="Документация проекта Atom Feed">
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/docusaurus-plugin-drawio/viewer.min.js"></script><link rel="stylesheet" href="/docs/assets/css/styles.c25de9f4.css">
+<script src="/docs/assets/js/runtime~main.63f3b7b1.js" defer="defer"></script>
+<script src="/docs/assets/js/main.57dcb927.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/docs/"><b class="navbar__title text--truncate">Мой Проект</b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/docs/docs/intro">Документация</a><a class="navbar__item navbar__link" href="/docs/api">API</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/docs/architecture"><span title="sequence diagram" class="linkLabel_WmDU">sequence diagram</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/docs/business-logic"><span title="Бизнес-процессы" class="linkLabel_WmDU">Бизнес-процессы</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/docs/intro"><span title="Концепция системы" class="linkLabel_WmDU">Концепция системы</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" href="/docs/docs/requirements"><span title="Требования к ПО" class="linkLabel_WmDU">Требования к ПО</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/docs/docs/stack"><span title="Хранение данных" class="linkLabel_WmDU">Хранение данных</span></a></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/docs/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Требования к ПО</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Требования к ПО</h1></header>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="функциональные-требования-fr">Функциональные требования (FR)<a href="#функциональные-требования-fr" class="hash-link" aria-label="Direct link to Функциональные требования (FR)" title="Direct link to Функциональные требования (FR)" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="uc-1-создание-графической-схемы-проекта">UC-1: Создание графической схемы проекта<a href="#uc-1-создание-графической-схемы-проекта" class="hash-link" aria-label="Direct link to UC-1: Создание графической схемы проекта" title="Direct link to UC-1: Создание графической схемы проекта" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>ID:</strong> UC-1</li>
+<li class=""><strong>Название:</strong> Создание графической схемы проекта</li>
+<li class=""><strong>Акторы:</strong> Пользователь</li>
+<li class=""><strong>Предусловия:</strong>
+<ul>
+<li class="">Пользователь авторизован в системе.</li>
+<li class="">Пользователь открыл рабочую область создания нового проекта.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Успех):</strong>
+<ul>
+<li class="">Визуальная схема отображена на экране и сохранена.</li>
+<li class="">Визуальная схема имеет необходимый для преобразования в задачи вид.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Неудача):</strong>
+<ul>
+<li class="">Визуальная схема не выведена.</li>
+<li class="">Пользователю выведено сообщение об ошибке/нарушении логики связей.</li>
+</ul>
+</li>
+<li class=""><strong>Основной поток:</strong>
+<ol>
+<li class="">Пользователь выбирает необходимый ему вид узла из панели и перетаскивает на поле.</li>
+<li class="">Система присваивает узлу порядковый номер и сохраняет информацию.</li>
+<li class="">Пользователь вводит в поле ввода текста внутри узла название и, при необходимости, описание.</li>
+<li class="">Пользователь нажимает на необходимый ему вид соединения узлов и перетаскивает на поле.</li>
+<li class="">Пользователь соединяет 2 узла на схеме выбранным в п.4 видом соединения.</li>
+<li class="">Система добавляет запись о наличии связи между узлами системы в матрицу смежности.</li>
+<li class="">Пользователь нажимает кнопку &quot;Сохранить&quot;.</li>
+<li class="">Система проверяет граф, зафиксированный в матрице смежности, на валидность.</li>
+<li class="">Система фиксирует матрицу и данные узлов проекта в базе данных.</li>
+</ol>
+</li>
+<li class=""><strong>Альтернативный поток 1 (Наличие циклов и кратных ребер):</strong>
+<ul>
+<li class="">Точка входа: шаг 8.</li>
+<li class="">8.1 Система находит цикл/кратное ребро в графе.</li>
+<li class="">8.2 Система блокирует кнопку сохранения.</li>
+<li class="">8.3 Система подсвечивает красным узлы и соединения, входящие в цикл.</li>
+<li class="">8.4 Система подсвечивает красным кратные соединения.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 1 (Отсутствие связи с базой данных):</strong>
+<ul>
+<li class="">Точка входа: шаг 9.</li>
+<li class="">9.1 Не удается сохранить схему в базе данных.</li>
+<li class="">9.2 Система отображает сообщение &quot;Не удалось сохранить проект&quot;.</li>
+<li class="">9.3 Появляются кнопки &quot;Повторить&quot; и &quot;Сообщить в поддержку&quot;.</li>
+<li class="">9.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Бизнес-правила:</strong>
+<ul>
+<li class="">Связь не может начинаться и заканчиваться на одном и том же узле.</li>
+<li class="">Граф может иметь любое число компонент связности.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="uc-2-генерация-списка-задач">UC-2: Генерация списка задач<a href="#uc-2-генерация-списка-задач" class="hash-link" aria-label="Direct link to UC-2: Генерация списка задач" title="Direct link to UC-2: Генерация списка задач" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>ID:</strong> UC-2</li>
+<li class=""><strong>Название:</strong> Генерация списка задач</li>
+<li class=""><strong>Акторы:</strong> Пользователь, ИИ-модуль</li>
+<li class=""><strong>Предусловия:</strong>
+<ul>
+<li class="">Текущая версия схемы валидна и сохранена в базе данных.</li>
+<li class="">Все узлы содержат текстовое название.</li>
+<li class="">Список сотрудников проекта содержит ≥ 1 запись.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Успех):</strong>
+<ul>
+<li class="">Сформирован черновик списка задач.</li>
+<li class="">На все задачи проставлены данные о ролях сотрудников, которым они адресованы.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Неудача):</strong>
+<ul>
+<li class="">ИИ не смог распознать данные в модели.</li>
+<li class="">Создан пустой список задач.</li>
+</ul>
+</li>
+<li class=""><strong>Основной поток:</strong>
+<ol>
+<li class="">Пользователь нажимает кнопку &quot;Сгенерировать задачи&quot;.</li>
+<li class="">Система передает в ИИ модуль информацию из базы данных: названия узлов и связи из матрицы смежности.</li>
+<li class="">ИИ модуль считывает информацию о названии и подписям к узлам и преобразует их в задачи.</li>
+<li class="">ИИ модуль анализирует связи между задачами из матрицы смежности.</li>
+<li class="">ИИ модуль генерирует к каждой задаче краткое описание и выбирает наиболее подходящую роль из списка сотрудников проекта.</li>
+<li class="">ИИ модуль определяет критический путь проекта и на его основе генерирует порядок задач.</li>
+<li class="">Система выводит пользователю сформированный черновик задач.</li>
+<li class="">Система сравнивает информацию из узлов с информацией из черновика.</li>
+</ol>
+</li>
+<li class=""><strong>Альтернативный поток 1 (Ошибка чтения информации из узла):</strong>
+<ul>
+<li class="">Точка входа: шаг 3.</li>
+<li class="">3.1 ИИ модуль считывает информацию, записанную в узле, и распознает ее как некорректную.</li>
+<li class="">3.2 ИИ модуль проверяет остальные узлы на корректность введенной информации.</li>
+<li class="">3.3 ИИ модуль передает системе ID узлов с некорректной информацией.</li>
+<li class="">3.4 Система подсвечивает узлы с переданными ID красным.</li>
+<li class="">3.5 Система выводит пользователю сообщение &quot;Введены некорректные данные в узлы&quot;.</li>
+<li class="">3.6 Система открывает пользователю режим редактирования схемы.</li>
+</ul>
+</li>
+<li class=""><strong>Альтернативный поток 2 (Не удалось определить исполнителя у части задач):</strong>
+<ul>
+<li class="">Точка входа: шаг 6.</li>
+<li class="">6.1 Система определяет, что в ≥ 1 задаче не заполнено поле роли исполнителя.</li>
+<li class="">6.2 Система отображает сообщение &quot;Не удалось определить исполнителя у некоторых задач&quot;.</li>
+<li class="">6.3 Появляются кнопки &quot;Повторить&quot; и &quot;Редактировать черновик&quot;.</li>
+</ul>
+</li>
+<li class=""><strong>Альтернативный поток 3 (Названия задач дублируют названия узлов):</strong>
+<ul>
+<li class="">Точка входа: шаг 7.</li>
+<li class="">7.1 Система не обнаруживает в черновике задач слов, отличных от информации в узлах.</li>
+<li class="">7.2 Система отображает сообщение &quot;Не удалось сформировать описание задач&quot;.</li>
+<li class="">7.3 Появляются кнопки &quot;Повторить&quot; и &quot;Редактировать черновик&quot;.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 1 (Отсутствие связи с ИИ модулем):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.</li>
+<li class="">1.1 ИИ модуль передает внутреннюю ошибку при нажатии кнопки.</li>
+<li class="">1.2 Система отображает сообщение &quot;Не удалось сгенерировать черновик&quot;.</li>
+<li class="">1.3 Появляются кнопки &quot;Повторить&quot; и &quot;Сообщить в поддержку&quot;.</li>
+<li class="">1.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 2 (Создан пустой список задач):</strong>
+<ul>
+<li class="">Точка входа: шаг 7.</li>
+<li class="">7.1 Система определяет количество созданных задач как 0.</li>
+<li class="">7.2 Система отображает сообщение &quot;Не удалось сгенерировать черновик&quot;.</li>
+<li class="">7.3 Появляются кнопки &quot;Повторить&quot; и &quot;Сообщить в поддержку&quot;.</li>
+<li class="">7.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Бизнес-правила:</strong>
+<ul>
+<li class="">При недостатке данных в узле ИИ модуль должен пытаться определить их самостоятельно на основе контекста.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="uc-3-утверждение-списка-задач">UC-3: Утверждение списка задач<a href="#uc-3-утверждение-списка-задач" class="hash-link" aria-label="Direct link to UC-3: Утверждение списка задач" title="Direct link to UC-3: Утверждение списка задач" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>ID:</strong> UC-3</li>
+<li class=""><strong>Название:</strong> Утверждение списка задач</li>
+<li class=""><strong>Акторы:</strong> Пользователь, ИИ модуль</li>
+<li class=""><strong>Предусловия:</strong>
+<ul>
+<li class="">Сформирован черновик с ненулевым количеством задач.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Успех):</strong>
+<ul>
+<li class="">Все задачи сформированы и переведены в статус &quot;на распределении&quot;.</li>
+<li class="">Первая &quot;волна&quot; задач распределена по исполнителям.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Неудача):</strong>
+<ul>
+<li class="">Задачи не сформированы в проекте.</li>
+<li class="">Пользователю выведено сообщение об ошибке.</li>
+</ul>
+</li>
+<li class=""><strong>Основной поток:</strong>
+<ol>
+<li class="">Пользователь просматривает сгенерированный список задач.</li>
+<li class="">Пользователь редактирует описание или название определенной задачи.</li>
+<li class="">Пользователь редактирует роль сотрудника у определенной задачи.</li>
+<li class="">Пользователь добавляет/удаляет &quot;блокирующие&quot; задачи для определенной задачи.</li>
+<li class="">Пользователь нажимает &quot;Подтвердить&quot;.</li>
+<li class="">Система сохраняет список задач и генерирует их в проекте.</li>
+<li class="">Система последовательно назначает исполнителей с нужной ролью к задачам.</li>
+</ol>
+</li>
+<li class=""><strong>Альтернативный поток 1 (Задача создана ошибочно):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.</li>
+<li class="">1.1 Пользователь удаляет определенную задачу.</li>
+<li class="">1.2 Система предлагает пользователю написать причину удаления задачи.</li>
+<li class="">1.3 Система передает в ИИ-модуль сообщение пользователя (при наличии).</li>
+</ul>
+</li>
+<li class=""><strong>Альтернативный поток 2 (Необходима дополнительная задача):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.</li>
+<li class="">1.1 Пользователь создает в черновике новую задачу.</li>
+<li class="">1.2 Пользователь вручную заполняет обязательные поля названия и роли исполнителя.</li>
+<li class="">1.3 Система предлагает пользователю написать причину добавления задачи.</li>
+<li class="">1.4 Система передает в ИИ-модуль сообщение пользователя (при наличии).</li>
+</ul>
+</li>
+<li class=""><strong>Альтернативный поток 3 (Список задач сформирован некорректно):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.</li>
+<li class="">1.1 Пользователь нажимает &quot;Перегенерировать&quot;.</li>
+<li class="">1.2 Система показывает пользователю окно ввода уточняющего сообщения для ИИ.</li>
+<li class="">1.3 Система передает в ИИ модуль запрос на генерацию нового черновика.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 1 (Не заполнены обязательные поля):</strong>
+<ul>
+<li class="">Точка входа: шаг 4.</li>
+<li class="">4.1 Система определяет, что не заполнено поле &quot;Название&quot; или &quot;Роль исполнителя&quot;.</li>
+<li class="">4.2 Система подсвечивает красным все такие незаполненные поля.</li>
+<li class="">4.3 Система переводит пользователя в режим редактирования черновика.</li>
+<li class="">4.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 2 (Ошибка генерации задач из черновика):</strong>
+<ul>
+<li class="">Точка входа: шаг 5.</li>
+<li class="">5.1 Система получает ошибку при генерации задачи.</li>
+<li class="">5.2 Система показывает сообщение &quot;Не удалось сгенерировать задачи&quot;.</li>
+<li class="">5.3 Появляются кнопки &quot;Повторить&quot; и &quot;Сообщить в поддержку&quot;.</li>
+<li class="">5.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 3 (На проекте нет исполнителей с нужными ролями):</strong>
+<ul>
+<li class="">Точка входа: шаг 7.</li>
+<li class="">7.1 Система начинает назначение задач из списка, относящегося к &quot;роли&quot;.</li>
+<li class="">7.2 Система показывает сообщение &quot;Не удалось назначить исполнителей на часть задач&quot;.</li>
+<li class="">7.3 Система подсвечивает красным очередь задач, на которую не может назначить исполнителя.</li>
+<li class="">7.4 Появляются кнопки &quot;Пропустить&quot; и &quot;Добавить сотрудников в проект&quot;.</li>
+<li class="">7.5 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Бизнес-правила:</strong>
+<ul>
+<li class="">Задаче может соответствовать только одна &quot;роль&quot; исполнителя.</li>
+<li class="">При полной перегенерации черновика пользователь не может отказаться от предложенных изменений.</li>
+<li class="">На одном исполнителе может быть несколько задач в конкретный момент времени.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="uc-4-перерасчет-траектории-выполнения-задач">UC-4: Перерасчет траектории выполнения задач<a href="#uc-4-перерасчет-траектории-выполнения-задач" class="hash-link" aria-label="Direct link to UC-4: Перерасчет траектории выполнения задач" title="Direct link to UC-4: Перерасчет траектории выполнения задач" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>ID:</strong> UC-4</li>
+<li class=""><strong>Название:</strong> Перерасчет траектории выполнения задач</li>
+<li class=""><strong>Акторы:</strong> Пользователь, Исполнитель задач, ИИ модуль</li>
+<li class=""><strong>Предусловия:</strong>
+<ul>
+<li class="">Список задач сформирован.</li>
+<li class="">На каждой задаче указана роль ее исполнителя.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Успех):</strong>
+<ul>
+<li class="">Распределена текущая &quot;волна&quot; задач по исполнителям.</li>
+<li class="">Создана предполагаемая очередь последующих задач для каждой &quot;роли&quot;.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Неудача):</strong>
+<ul>
+<li class="">Исполнители не назначены на задачи.</li>
+<li class="">Пользователю отправлено сообщение об ошибке.</li>
+</ul>
+</li>
+<li class=""><strong>Основной поток:</strong>
+<ol>
+<li class="">Исполнитель переводит текущую задачу в статус &quot;Выполнено&quot;.</li>
+<li class="">Система убирает завершенную задачу из очереди задач для определенной роли.</li>
+<li class="">Система отправляет запрос в ИИ модуль на корректировку критического пути проекта.</li>
+<li class="">Система проверяет статусы блокирующих задач у первой задачи в каждой очереди.</li>
+<li class="">Система распределяет доступные для выполнения задачи на исполнителей.</li>
+</ol>
+</li>
+<li class=""><strong>Альтернативный поток 1 (Необходимо ручное изменение траектории менеджером):</strong>
+<ul>
+<li class="">Точка входа: шаг 3.</li>
+<li class="">3.1 Пользователь вручную корректирует задачи из списка.</li>
+<li class="">3.2 Система отправляет в ИИ модуль запрос на внеплановый перерасчет.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 1 (Попадание системы в &quot;тупик&quot;):</strong>
+<ul>
+<li class="">Точка входа: шаг 4.</li>
+<li class="">4.1 Система не находит возможных для выполнения задач при перерасчете ИИ модулем.</li>
+<li class="">4.2 Система уведомляет пользователя о невозможности продолжения работы над проектом автоматически.</li>
+<li class="">4.3 Система переводит пользователя в режим ручного редактирования задач.</li>
+<li class="">4.4 Use Case завершается.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="uc-5-генерация-базового-отчета">UC-5: Генерация базового отчета<a href="#uc-5-генерация-базового-отчета" class="hash-link" aria-label="Direct link to UC-5: Генерация базового отчета" title="Direct link to UC-5: Генерация базового отчета" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>ID:</strong> UC-5</li>
+<li class=""><strong>Название:</strong> Генерация базового отчета</li>
+<li class=""><strong>Акторы:</strong> Пользователь, ИИ модуль</li>
+<li class=""><strong>Предусловия:</strong>
+<ul>
+<li class="">Список задач сформирован.</li>
+<li class="">Выполнена хотя бы одна задача из проекта.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Успех):</strong>
+<ul>
+<li class="">На экране отображен актуальный отчет.</li>
+<li class="">Рассчитаны прогнозные даты проекта.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Неудача):</strong>
+<ul>
+<li class="">Отчет не сформирован.</li>
+<li class="">Выводится надпись &quot;Недостаточно данных для формирования отчета&quot;.</li>
+</ul>
+</li>
+<li class=""><strong>Основной поток:</strong>
+<ol>
+<li class="">Пользователь заходит в вкладку формирования отчета.</li>
+<li class="">Система рассчитывает данные о количестве задач и проценте выполненных задач.</li>
+<li class="">Система передает в ИИ модуль данные о среднем времени выполнения задач каждой ролью.</li>
+<li class="">ИИ модуль рассчитывает предполагаемое время выполнения оставшихся задач.</li>
+<li class="">Система выводит отчет на экран в виде дашборда.</li>
+</ol>
+</li>
+<li class=""><strong>Альтернативный поток 1 (Недостаточно данных для формирования отчета):</strong>
+<ul>
+<li class="">Точка входа: шаг 2.</li>
+<li class="">2.1 Система определяет отсутствие выполненных задач.</li>
+<li class="">2.2 Система выводит сообщение &quot;Прогресс по проекту отсутствует&quot;.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 1 (Ошибка создания дашборда):</strong>
+<ul>
+<li class="">Точка входа: шаг 5.</li>
+<li class="">5.1 База данных недоступна на момент запроса.</li>
+<li class="">5.2 Система выводит сообщение &quot;Невозможно обновить данные&quot;.</li>
+<li class="">5.3 Система отображает последнее сохраненное в кэше состояние отчета.</li>
+</ul>
+</li>
+<li class=""><strong>Бизнес-правила:</strong>
+<ul>
+<li class="">Предположительные сроки завершения не могут быть раньше текущей даты.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="uc-6-добавление-сотрудников-проекта">UC-6: Добавление сотрудников проекта<a href="#uc-6-добавление-сотрудников-проекта" class="hash-link" aria-label="Direct link to UC-6: Добавление сотрудников проекта" title="Direct link to UC-6: Добавление сотрудников проекта" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>ID:</strong> UC-6</li>
+<li class=""><strong>Название:</strong> Добавление сотрудников проекта</li>
+<li class=""><strong>Акторы:</strong> Пользователь</li>
+<li class=""><strong>Предусловия:</strong>
+<ul>
+<li class="">Пользователь авторизован.</li>
+<li class="">Пользователь находится в системе управления проектом.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Успех):</strong>
+<ul>
+<li class="">Список сотрудников проекта сформирован и сохранен.</li>
+<li class="">Сотрудники могут быть назначены на задачи в соответствии с ролью.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Неудача):</strong>
+<ul>
+<li class="">Список сотрудников не изменен.</li>
+<li class="">Пользователь получает сообщение об ошибке.</li>
+</ul>
+</li>
+<li class=""><strong>Основной поток:</strong>
+<ol>
+<li class="">Пользователь переходит в вкладку &quot;Сотрудники&quot; в текущем проекте.</li>
+<li class="">Пользователь нажимает кнопку &quot;Добавить&quot;.</li>
+<li class="">Система открывает поле для назначения сотрудника на проект.</li>
+<li class="">Пользователь в поисковой строке ищет нужного сотрудника по email.</li>
+<li class="">Пользователь выбирает сотруднику &quot;роль&quot; на проекте.</li>
+<li class="">Пользователь нажимает &quot;Добавить&quot;.</li>
+<li class="">Система проверяет наличие сотрудника с теми же данными на проекте.</li>
+<li class="">Система добавляет сотрудника в список проекта.</li>
+<li class="">Пользователь нажимает &quot;Сохранить&quot;.</li>
+<li class="">Система сохраняет итоговый список сотрудников.</li>
+</ol>
+</li>
+<li class=""><strong>Альтернативный поток 1 (Добавление &quot;роли&quot; сотруднику):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.</li>
+<li class="">1.1 Пользователь выбирает сотрудника из списка проекта и нажимает &quot;Редактировать&quot;.</li>
+<li class="">1.2 Пользователь добавляет новую &quot;роль&quot; сотруднику.</li>
+<li class="">1.3 Пользователь нажимает &quot;Сохранить&quot;.</li>
+<li class="">1.4 Система сохраняет итоговый список сотрудников.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 1 (Нет пользователя с предоставленными данными):</strong>
+<ul>
+<li class="">Точка входа: шаг 4.</li>
+<li class="">4.1 Не удается найти сотрудника с введенным email/ФИО.</li>
+<li class="">4.2 Система отображает сообщение &quot;Сотрудник не найден&quot;.</li>
+<li class="">4.3 Система меняет фон поля поиска на красный.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 2 (Добавление уже существующего сотрудника):</strong>
+<ul>
+<li class="">Точка входа: шаг 7.</li>
+<li class="">7.1 Система находит сотрудника с теми же данными в проекте.</li>
+<li class="">7.2 Система выводит надпись &quot;Данный сотрудник уже назначен на проект&quot;.</li>
+<li class="">7.3 Система блокирует кнопку &quot;Сохранить&quot;.</li>
+<li class="">7.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 3 (Отсутствие связи с базой данных):</strong>
+<ul>
+<li class="">Точка входа: шаг 9.</li>
+<li class="">9.1 Не удается сохранить список в базе данных.</li>
+<li class="">9.2 Система отображает сообщение &quot;Не удалось сохранить проект&quot;.</li>
+<li class="">9.3 Появляются кнопки &quot;Повторить&quot; и &quot;Сообщить в поддержку&quot;.</li>
+<li class="">9.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 4 (Добавление существующей роли):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.2.</li>
+<li class="">1.2.1 Пользователь выбирает из списка уже назначенную сотруднику роль.</li>
+<li class="">1.2.2 Система отображает сообщение &quot;Роль уже назначена&quot;.</li>
+<li class="">1.2.3 Система блокирует кнопку &quot;Сохранить&quot;.</li>
+<li class="">1.2.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Бизнес-правила:</strong>
+<ul>
+<li class="">Один сотрудник может иметь несколько &quot;ролей&quot; на проекте.</li>
+<li class="">&quot;Роли&quot; сотрудника выбираются из списка, пополняемого пользователем.</li>
+</ul>
+</li>
+</ul>
+<hr>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="uc-7-удаление-сотрудников-проекта">UC-7: Удаление сотрудников проекта<a href="#uc-7-удаление-сотрудников-проекта" class="hash-link" aria-label="Direct link to UC-7: Удаление сотрудников проекта" title="Direct link to UC-7: Удаление сотрудников проекта" translate="no">​</a></h3>
+<ul>
+<li class=""><strong>ID:</strong> UC-7</li>
+<li class=""><strong>Название:</strong> Удаление сотрудников проекта</li>
+<li class=""><strong>Акторы:</strong> Пользователь</li>
+<li class=""><strong>Предусловия:</strong>
+<ul>
+<li class="">Пользователь авторизован.</li>
+<li class="">Пользователь находится в системе управления проектом.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Успех):</strong>
+<ul>
+<li class="">Список сотрудников проекта сформирован и сохранен.</li>
+<li class="">Сотрудники могут быть назначены на задачи в соответствии с ролью.</li>
+</ul>
+</li>
+<li class=""><strong>Постусловия (Неудача):</strong>
+<ul>
+<li class="">Список сотрудников не изменен.</li>
+<li class="">Пользователь получает сообщение об ошибке.</li>
+</ul>
+</li>
+<li class=""><strong>Основной поток:</strong>
+<ol>
+<li class="">Пользователь переходит в вкладку &quot;Сотрудники&quot; в текущем проекте.</li>
+<li class="">Пользователь выбирает сотрудника из списка проекта и нажимает &quot;Удалить&quot;.</li>
+<li class="">Система проверяет наличие других сотрудников с той же &quot;ролью&quot; и наличие незавершенных задач.</li>
+<li class="">Система показывает пользователю окно подтверждения удаления сотрудника.</li>
+<li class="">Система удаляет сотрудника с проекта.</li>
+<li class="">Система сохраняет итоговый список сотрудников.</li>
+</ol>
+</li>
+<li class=""><strong>Альтернативный поток 1 (Удаление &quot;роли&quot; сотрудника):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.</li>
+<li class="">1.1 Пользователь выбирает сотрудника из списка проекта и нажимает &quot;Редактировать&quot;.</li>
+<li class="">1.2 Пользователь выбирает роль сотрудника и нажимает &quot;Удалить&quot;.</li>
+<li class="">1.3 Система проверяет наличие на сотруднике незавершенных задач с удаляемой ролью.</li>
+<li class="">1.4 Система проверяет наличие других сотрудников с той же &quot;ролью&quot; на проекте.</li>
+<li class="">1.5 Система проверяет наличие у сотрудника других ролей.</li>
+<li class="">1.6 Система показывает пользователю окно подтверждения удаления роли.</li>
+<li class="">1.7 Пользователь нажимает &quot;Сохранить&quot;.</li>
+<li class="">1.8 Система сохраняет итоговый список сотрудников.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 1 (Удаление сотрудника с незакрытыми задачами):</strong>
+<ul>
+<li class="">Точка входа: шаг 2.</li>
+<li class="">2.1 Система находит на сотруднике незавершенную задачу из проекта.</li>
+<li class="">2.2 Система отображает сообщение &quot;У сотрудника есть незавершенные задачи&quot;.</li>
+<li class="">2.3 Система блокирует кнопку &quot;Сохранить&quot;.</li>
+<li class="">2.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 2 (Удаление единственного сотрудника проекта с определенной ролью):</strong>
+<ul>
+<li class="">Точка входа: шаг 2.</li>
+<li class="">2.1 Система определяет количество сотрудников с той же ролью как 0.</li>
+<li class="">2.2 Система определяет количество задач в очереди для той же роли как &gt;0.</li>
+<li class="">2.3 Система отображает сообщение &quot;Нельзя удалить выбранного сотрудника&quot;.</li>
+<li class="">2.4 Система блокирует кнопку &quot;Сохранить&quot;.</li>
+<li class="">2.5 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 3 (Удаление роли у единственного сотрудника проекта с определенной ролью):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.2.</li>
+<li class="">1.2.1 Система определяет количество сотрудников с той же ролью как 0.</li>
+<li class="">1.2.2 Система определяет количество задач в очереди для той же роли как &gt;0.</li>
+<li class="">1.2.3 Система отображает сообщение &quot;Нельзя удалить выбранную роль&quot;.</li>
+<li class="">1.2.4 Система блокирует кнопку &quot;Сохранить&quot;.</li>
+<li class="">1.2.5 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Исключительный поток 4 (Удаление роли у сотрудника с незакрытыми задачами той же роли):</strong>
+<ul>
+<li class="">Точка входа: шаг 1.2.</li>
+<li class="">1.2.1 Система находит на сотруднике незавершенную задачу из проекта с удаляемой ролью.</li>
+<li class="">1.2.2 Система отображает сообщение &quot;У сотрудника есть незавершенные задачи&quot;.</li>
+<li class="">1.2.3 Система блокирует кнопку &quot;Сохранить&quot;.</li>
+<li class="">1.2.4 Use Case завершается.</li>
+</ul>
+</li>
+<li class=""><strong>Бизнес-правила:</strong>
+<ul>
+<li class="">Удаление сотрудника из проекта возможно только после переназначения всех его задач другим сотрудникам с аналогичной ролью.</li>
+</ul>
+</li>
+</ul>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="нефункциональные-требования-nfr">Нефункциональные требования (NFR)<a href="#нефункциональные-требования-nfr" class="hash-link" aria-label="Direct link to Нефункциональные требования (NFR)" title="Direct link to Нефункциональные требования (NFR)" translate="no">​</a></h2>
+<table><thead><tr><th>Номер</th><th>Категория</th><th>Требование</th><th>Приоритет</th><th>Обоснование</th></tr></thead><tbody><tr><td>NFR-001</td><td>Производительность</td><td>Время пересчета траектории проекта после завершения задачи не должно превышать 47 секунд</td><td>Must Have</td><td>Исследования показывают, что 47 сек. - среднее время, которое человек держит концентрацию на &quot;одном экране&quot; и может начать работу над следующей задачей без задержки, что влияет на общее время работы над проектом</td></tr><tr><td>NFR-002</td><td>Удобство</td><td>Механизм перемещения элементов должен основываться на принципе Drag-and-Drop</td><td>Could Have</td><td>Удобство использования напрямую влияет на скорость формирования схем менеджером. При наличии сложностей с перемещением элементов на схеме, введение нового функционала получит больше негативных отзывов от пользователей</td></tr><tr><td>NFR-003</td><td>Надежность</td><td>Система должна сохранять текущее состояние холста каждые 30 секунд</td><td>Should Have</td><td>Несохраненные данные схемы проектов будут утеряны при сбое, что вызовет негативную реакцию пользователей, так как потребует время на восстановление и увеличение времени работы над проектом</td></tr><tr><td>NFR-004</td><td>Доступность</td><td>Система должна быть доступна для использования 99% времени</td><td>Must Have</td><td>Простой в работе системы приводит к задержке распределения задач и приостановке проекта. Оптимизация времени работы над проектом является ключевой бизнес-целью системы</td></tr><tr><td>NFR-005</td><td>Безопасность</td><td>Система должна поддерживать разграничение прав доступа на основе ролей: • &quot;Менеджер&quot; — полный доступ к редактированию схем и задач, запуску ИИ-модуля • &quot;Исполнитель&quot; — доступ к редактированию задач и просмотру схем • &quot;Неавторизованный пользователь&quot; — отсутствие доступа к просмотру и редактированию всех частей системы</td><td>Must Have</td><td>Исполнители не должны иметь возможности менять логику процесса, так как это может влиять на итоги проекта. Люди извне не должны иметь возможность наблюдать за процессами проекта, так как проекты компаний в большинстве случаев защищены соглашениями о неразглашении</td></tr></tbody></table></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/docs/docs/intro"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Концепция системы</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/docs/docs/stack"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Хранение данных</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#функциональные-требования-fr" class="table-of-contents__link toc-highlight">Функциональные требования (FR)</a><ul><li><a href="#uc-1-создание-графической-схемы-проекта" class="table-of-contents__link toc-highlight">UC-1: Создание графической схемы проекта</a></li><li><a href="#uc-2-генерация-списка-задач" class="table-of-contents__link toc-highlight">UC-2: Генерация списка задач</a></li><li><a href="#uc-3-утверждение-списка-задач" class="table-of-contents__link toc-highlight">UC-3: Утверждение списка задач</a></li><li><a href="#uc-4-перерасчет-траектории-выполнения-задач" class="table-of-contents__link toc-highlight">UC-4: Перерасчет траектории выполнения задач</a></li><li><a href="#uc-5-генерация-базового-отчета" class="table-of-contents__link toc-highlight">UC-5: Генерация базового отчета</a></li><li><a href="#uc-6-добавление-сотрудников-проекта" class="table-of-contents__link toc-highlight">UC-6: Добавление сотрудников проекта</a></li><li><a href="#uc-7-удаление-сотрудников-проекта" class="table-of-contents__link toc-highlight">UC-7: Удаление сотрудников проекта</a></li></ul></li><li><a href="#нефункциональные-требования-nfr" class="table-of-contents__link toc-highlight">Нефункциональные требования (NFR)</a></li></ul></div></div></div></div></main></div></div></div></div>
+</body>
+</html>
