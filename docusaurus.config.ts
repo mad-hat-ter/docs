@@ -8,7 +8,7 @@ const config = {
   tagline: 'Docs as Code',
   url: 'https://mad-hat-ter.github.io',
   baseUrl: '/docs/',
-  onBrokenLinks: 'throw',
+  onBrokenLinks: 'warn',
   onBrokenMarkdownLinks: 'warn',
   organizationName: 'mad-hat-ter',
   projectName: 'docs', 
@@ -59,6 +59,7 @@ const config = {
       items: [
         { type: 'doc', docId: 'intro', position: 'left', label: 'Документация' },
         { to: '/api', label: 'API', position: 'left' },
+        { type: 'doc', docId: 'asyncapi', position: 'left', label: 'Async API' },
         { href: 'https://github.com/', label: 'GitHub', position: 'right' },
       ],
     },

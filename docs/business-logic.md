@@ -14,9 +14,6 @@
 | Утверждение результата работы ИИ модуля | R/A | C | I | - | C | I |
 | Мониторинг работы системы | A | I | R | - | - | C |
 
-## BPMN
-
-<img src={require('@site/static/img/bpmn.png').default} width="2000" />
 
 ## Use Case
 
